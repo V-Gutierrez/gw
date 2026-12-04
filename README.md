@@ -24,14 +24,16 @@ Every Google Workspace tool is either calendar-only, admin-only, or abandoned. N
 
 `gw` fixes that. One login per profile, first-class JSON output, and profile-aware config when you need multiple accounts.
 
-Since v0.9.0 it also administers the domain: 31 commands under `gw admin` that read the inventory and manage it — create a user with their full directory profile, move a leaver's Drive to whoever stays, then delete the account. The Admin Console does all of this too, in a browser, one click at a time.
+Since v0.9.0 it also administers the domain: 32 commands under `gw admin` that read the inventory and manage it — create a user with their full directory profile, move a leaver's Drive to whoever stays, then delete the account. The Admin Console does all of this too, in a browser, one click at a time.
 
 ## Install
 
-### macOS / Linux (pip)
+### macOS / Linux (pip, from GitHub)
+
+The `gw-cli` name on PyPI belongs to an unrelated project. Install from this repository instead:
 
 ```bash
-pip install gw-cli
+pip install "git+https://github.com/V-Gutierrez/gw.git"
 ```
 
 ### macOS (Homebrew)
@@ -274,7 +276,7 @@ gw mcp serve
 
 ## Workspace Administration
 
-`gw admin` covers the domain: 31 commands, 14 of them read-only. It needs its own consent
+`gw admin` covers the domain: 32 commands, 14 of them read-only. It needs its own consent
 (`gw auth login --admin` for reading, `--admin-write` to manage) and a super-admin role on
 the domain — the scopes are deliberately separate from the personal ones, so granting them
 cannot disturb an existing login.
